@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KhmerFlow — Type Latin, Get Khmer Instantly</title>
+<meta name="description" content="KhmerFlow converts Romanized Khmer into proper Khmer script instantly while you type. 100% offline, no translation, just fast, accurate script conversion.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+<!-- Fonts: characterful serif for display, humanist sans for body, Khmer-capable face for script output.
+     Loaded from Google Fonts as a progressive enhancement — if offline, the system font
+     fallback stack (declared in style.css) still renders Khmer script correctly. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Battambang:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= AMBIENT BACKGROUND ================= -->
+<div class="bg-scene" aria-hidden="true">
+  <div class="bg-blob bg-blob--gold"></div>
+  <div class="bg-blob bg-blob--jade"></div>
+  <div class="bg-grid"></div>
+</div>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="brand">
+      <img src="favicon.svg" alt="" class="brand-mark" width="36" height="36">
+      <span class="brand-word">KhmerFlow</span>
+    </a>
+
+    <div class="header-actions">
+      <span class="dict-pill" id="dictPill" title="Dictionary status">
+        <span class="dict-pill-dot" id="dictPillDot"></span>
+        <span id="dictPillText">Loading dictionary…</span>
+      </span>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v3M12 18.5v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2.5 12h3M18.5 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" stroke-linecap="round"/></svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero container">
+    <p class="eyebrow">Romanized Khmer → Khmer script, in real time</p>
+    <h1 class="hero-title">
+      Type the way you speak.<br>
+      <span class="hero-title-accent">Read the way it's written.</span>
+    </h1>
+    <p class="hero-sub">
+      KhmerFlow turns everyday Romanized Khmer — <em>sousdey bong</em>, <em>arkun</em>, <em>som tos</em> —
+      into proper Khmer script the instant you type it. No translation. No internet connection.
+      Just your keyboard, flowing into ខ្មែរ.
+    </p>
+  </section>
+
+  <!-- ================= CONVERTER APP ================= -->
+  <section class="converter-section container" aria-label="Converter">
+    <div class="converter-card glass" id="converterCard">
+
+      <div class="panes">
+        <!-- INPUT PANE -->
+        <div class="pane pane--input">
+          <div class="pane-head">
+            <label for="inputArea" class="pane-label">
+              <span class="pane-label-tag">LATIN</span> Romanized Khmer
+            </label>
+            <button class="ghost-btn" id="clearBtn" title="Clear input (Ctrl+L)">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Clear
+            </button>
+          </div>
+          <textarea
+            id="inputArea"
+            class="pane-textarea"
+            placeholder="Start typing… e.g. sousdey bong, sokhsabay te?"
+            autofocus
+            spellcheck="false"
+            aria-label="Type Romanized Khmer here"
+          ></textarea>
+          <div class="pane-foot">
+            <span id="charCount">0 characters</span>
+            <span class="dot-sep">•</span>
+            <span id="wordCount">0 words</span>
+          </div>
+        </div>
+
+        <!-- FLOW DIVIDER (signature element) -->
+        <div class="flow-divider" id="flowDivider" aria-hidden="true">
+          <svg viewBox="0 0 120 320" preserveAspectRatio="none" class="flow-svg flow-svg--desktop">
+            <path id="flowPathV" d="M60 0 C 20 60, 100 100, 60 160 C 20 220, 100 260, 60 320" />
+          </svg>
+          <svg viewBox="0 0 320 60" preserveAspectRatio="none" class="flow-svg flow-svg--mobile">
+            <path id="flowPathH" d="M0 30 C 60 0, 100 60, 160 30 C 220 0, 260 60, 320 30" />
+          </svg>
+          <div class="flow-bud">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+              <path d="M12 2c3 3 3 7 0 10-3-3-3-7 0-10z" fill="currentColor" opacity="0.9"/>
+              <path d="M12 22c-4-1-7-4-7-8 3 0 6 1 7 4 1-3 4-4 7-4 0 4-3 7-7 8z" fill="currentColor"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- OUTPUT PANE -->
+        <div class="pane pane--output">
+          <div class="pane-head">
+            <label for="outputArea" class="pane-label">
+              <span class="pane-label-tag pane-label-tag--khmer">ខ្មែរ</span> Khmer script
+            </label>
+            <button class="ghost-btn" id="copyBtn" title="Copy output (Ctrl+C)">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>
+              Copy
+            </button>
+          </div>
+          <div id="outputArea" class="pane-output" aria-live="polite">
+            <p class="empty-state" id="emptyState">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3c3 3 3 8 0 11-3-3-3-8 0-11z"/><path d="M12 21c-4-1-7-4.5-7-9 3.5 0 6.5 1 7 4.5.5-3.5 3.5-4.5 7-4.5 0 4.5-3 8-7 9z"/></svg>
+              Khmer script will flow in here
+            </p>
+          </div>
+          <div class="pane-foot">
+            <span id="matchInfo">Waiting for input…</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- TOAST -->
+      <div class="toast" id="toast" role="status"></div>
+    </div>
+
+    <p class="shortcut-hints">
+      <kbd>Ctrl</kbd>+<kbd>Enter</kbd> convert now &nbsp;•&nbsp;
+      <kbd>Ctrl</kbd>+<kbd>C</kbd> copy output &nbsp;•&nbsp;
+      <kbd>Ctrl</kbd>+<kbd>L</kbd> clear input
+    </p>
+  </section>
+
+  <!-- ================= FEATURES ================= -->
+  <section class="features container">
+    <div class="feature-card glass">
+      <div class="feature-icon feature-icon--gold">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2 L4 14h6l-1 8 9-12h-6z" stroke-linejoin="round"/></svg>
+      </div>
+      <h3>Instant, live conversion</h3>
+      <p>Every keystroke flows straight to Khmer script — no button to press, no lag to wait through.</p>
+    </div>
+    <div class="feature-card glass">
+      <div class="feature-icon feature-icon--jade">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      </div>
+      <h3>Forgives typos</h3>
+      <p>Fuzzy matching understands close-enough spellings, so <em>sousdey</em>, <em>soursdey</em> and <em>susdey</em> all land correctly.</p>
+    </div>
+    <div class="feature-card glass">
+      <div class="feature-icon feature-icon--saffron">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M2 12h20" stroke-linecap="round"/><circle cx="12" cy="12" r="9"/></svg>
+      </div>
+      <h3>Works fully offline</h3>
+      <p>The dictionary lives on your device. No server, no API key, no data leaving your browser — ever.</p>
+    </div>
+    <div class="feature-card glass">
+      <div class="feature-icon feature-icon--gold">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5V6a2 2 0 0 1 2-2h10.5A1.5 1.5 0 0 1 18 5.5v13" /><path d="M4 19.5A1.5 1.5 0 0 0 5.5 21H18" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h3><span id="statEntries">350+</span> words, many spellings</h3>
+      <p>Greetings, family, food, slang, numbers and more — with <span id="statVariants">1,000+</span> accepted romanizations.</p>
+    </div>
+  </section>
+
+  <!-- ================= HOW IT WORKS ================= -->
+  <section class="how container">
+    <h2 class="how-title">Not a translator. A typing shortcut.</h2>
+    <p class="how-sub">KhmerFlow never tells you what a word <em>means</em> — it only rewrites how it's <em>written</em>.</p>
+    <div class="how-example glass">
+      <div class="how-example-row">
+        <span class="how-tag how-tag--latin">You type</span>
+        <span class="how-text">khnhom ot deng te</span>
+      </div>
+      <div class="how-arrow">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="how-example-row">
+        <span class="how-tag how-tag--khmer">KhmerFlow writes</span>
+        <span class="how-text how-text--khmer">ខ្ញុំអត់ដឹងទេ</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="favicon.svg" alt="" width="28" height="28">
+      <div>
+        <div class="footer-brand-name">KhmerFlow</div>
+        <div class="footer-tagline">Built for Cambodia's keyboards.</div>
+      </div>
+    </div>
+    <p class="footer-roadmap">
+      Next up: Android &amp; iOS keyboards, a Chrome extension, and a desktop app —
+      see <strong>README.md</strong> for the full roadmap.
+    </p>
+    <p class="footer-copy">&copy; <span id="year"></span> KhmerFlow. Made with ស្នេហា for the Khmer language.</p>
+  </div>
+</footer>
+
+<!-- Offline-safe embedded dictionary fallback (see dictionary.js header comment) -->
+<script src="dictionary.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
