@@ -645,6 +645,7 @@ add("អាប្រកាច់", ["ah pkach", "ah p'kach"], "curse", "you seiz
 add("អាអាចម៍", ["ah ach"], "curse", "you shit")
 add("ចុយម្រាយ", ["jmr", "joy mray"], "curse", "motherfucker")
 add("កន្ដួយម៉ែ", ["kdm", "kdoy mea", "kdouy mea"], "curse", "pussy")
+add("ក្ដ", ["kdor", "k'dor"], "curse", "dick")
 
 
 # ---------------------------------------------------------------------------
