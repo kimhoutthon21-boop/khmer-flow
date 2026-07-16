@@ -177,5 +177,3 @@ decoupled from the DOM so it can be reused as-is:
 
 HTML5, CSS3, vanilla JavaScript (ES2017+). No frameworks, no bundler, no
 package.json. Runs entirely client-side.
-#   k h m e r - f l o w 1  
- 
