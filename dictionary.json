@@ -69,7 +69,7 @@
         "choomreablea",
         "chhumreablea",
         "jumreablea",
-        "chumreaableaa",
+        "j'reab lea",
         "cumreablea",
         "choumreablea"
       ],
@@ -82,7 +82,7 @@
         "lea heuy",
         "leahery",
         "lea hz",
-        "lea hoy",
+        "lea hx",
         "leaheri",
         "leaahery"
       ],
@@ -106,6 +106,24 @@
       ],
       "category": "greetings",
       "gloss": "how are you"
+    },
+    {
+      "khmer": "សុខ",
+      "roman": [
+        "sok"
+      ],
+      "category": "greetings",
+      "gloss": "peaces"
+    },
+    {
+      "khmer": "សប្បាយ",
+      "roman": [
+        "sby",
+        "saby",
+        "sabay"
+      ],
+      "category": "greetings",
+      "gloss": "happy"
     },
     {
       "khmer": "សុខសប្បាយ",
@@ -157,7 +175,7 @@
         "anhcheoon",
         "anhceun",
         "anhchhoeun",
-        "anhcheoun",
+        "jernh",
         "anhcoeun",
         "anhchoeoon",
         "anhjeun",
@@ -182,10 +200,22 @@
       "gloss": "welcome"
     },
     {
+      "khmer": "ស្វាគមន៍",
+      "roman": [
+        "svakum",
+        "svakum",
+        "svakom"
+      ],
+      "category": "greetings",
+      "gloss": "welcome"
+    },
+    {
       "khmer": "រាត្រីសួស្តី",
       "roman": [
         "reatrey sousdey",
-        "reatrei sousdey"
+        "reatrei sousdey",
+        "reatry sursdey",
+        "goodnight"
       ],
       "category": "greetings",
       "gloss": "good night"
@@ -194,7 +224,9 @@
       "khmer": "អរុណសួស្តី",
       "roman": [
         "arun sursdey",
-        "aroun sousdey"
+        "aroun sousdey",
+        "ahrun sursdey",
+        "good night"
       ],
       "category": "greetings",
       "gloss": "good morning"
@@ -242,6 +274,202 @@
       ],
       "category": "common",
       "gloss": "thank you very much"
+    },
+    {
+      "khmer": "ជីវិត",
+      "roman": [
+        "jivet",
+        "j'vet",
+        "jiveat",
+        "jevit"
+      ],
+      "category": "common",
+      "gloss": "life"
+    },
+    {
+      "khmer": "ដើម្បី",
+      "roman": [
+        "derm3",
+        "dermbey",
+        "dermbei"
+      ],
+      "category": "common",
+      "gloss": "broken"
+    },
+    {
+      "khmer": "ខូច",
+      "roman": [
+        "khoch"
+      ],
+      "category": "common",
+      "gloss": "broken"
+    },
+    {
+      "khmer": "ជាតិ",
+      "roman": [
+        "jeat"
+      ],
+      "category": "common",
+      "gloss": "good"
+    },
+    {
+      "khmer": "បាក់",
+      "roman": [
+        "bak"
+      ],
+      "category": "common",
+      "gloss": "broken"
+    },
+    {
+      "khmer": "ការ",
+      "roman": [
+        "ka"
+      ],
+      "category": "common",
+      "gloss": "that"
+    },
+    {
+      "khmer": "លើ",
+      "roman": [
+        "ler"
+      ],
+      "category": "common",
+      "gloss": "up"
+    },
+    {
+      "khmer": "ក្រោម",
+      "roman": [
+        "krorm",
+        "krom"
+      ],
+      "category": "common",
+      "gloss": "down"
+    },
+    {
+      "khmer": "ទៀត",
+      "roman": [
+        "tt",
+        "teat"
+      ],
+      "category": "common",
+      "gloss": "again"
+    },
+    {
+      "khmer": "ប្រយោជន៍",
+      "roman": [
+        "pyouch",
+        "p'youch",
+        "pyoch",
+        "p'yoch",
+        "proyouch"
+      ],
+      "category": "common",
+      "gloss": "benefit"
+    },
+    {
+      "khmer": "ម៉ង",
+      "roman": [
+        "mg"
+      ],
+      "category": "common",
+      "gloss": "all"
+    },
+    {
+      "khmer": "ចាញ់",
+      "roman": [
+        "janh",
+        "chanh"
+      ],
+      "category": "common",
+      "gloss": "lose"
+    },
+    {
+      "khmer": "ឈ្នះ",
+      "roman": [
+        "chneas",
+        "ch'neas",
+        "chnes",
+        "ch'nes"
+      ],
+      "category": "common",
+      "gloss": "win"
+    },
+    {
+      "khmer": "តែ",
+      "roman": [
+        "tea"
+      ],
+      "category": "common",
+      "gloss": "but"
+    },
+    {
+      "khmer": "បើ",
+      "roman": [
+        "ber"
+      ],
+      "category": "common",
+      "gloss": "if"
+    },
+    {
+      "khmer": "ទី",
+      "roman": [
+        "ti"
+      ],
+      "category": "common",
+      "gloss": "order"
+    },
+    {
+      "khmer": "ដដែល",
+      "roman": [
+        "dor del",
+        "tdel",
+        "t'del"
+      ],
+      "category": "common",
+      "gloss": "same"
+    },
+    {
+      "khmer": "ដែល",
+      "roman": [
+        "del"
+      ],
+      "category": "common",
+      "gloss": "too"
+    },
+    {
+      "khmer": "ណ៎ក",
+      "roman": [
+        "nork"
+      ],
+      "category": "common",
+      "gloss": "that"
+    },
+    {
+      "khmer": "អស់",
+      "roman": [
+        "os",
+        "ors"
+      ],
+      "category": "common",
+      "gloss": "nothing left"
+    },
+    {
+      "khmer": "ច្រើន",
+      "roman": [
+        "jrern",
+        "jren"
+      ],
+      "category": "common",
+      "gloss": "a lot"
+    },
+    {
+      "khmer": "គឺ",
+      "roman": [
+        "kue",
+        "ker"
+      ],
+      "category": "common",
+      "gloss": "is"
     },
     {
       "khmer": "សុំទោស",
@@ -309,31 +537,13 @@
       "gloss": "yes (male speaker)"
     },
     {
-      "khmer": "ចាស",
-      "roman": [
-        "jas"
-      ],
-      "category": "common",
-      "gloss": "yes (female speaker)"
-    },
-    {
       "khmer": "ទេ",
       "roman": [
         "te",
-        "teh",
-        "the",
-        "theh"
+        "teh"
       ],
       "category": "common",
       "gloss": "no"
-    },
-    {
-      "khmer": "ទេទេ",
-      "roman": [
-        "te te"
-      ],
-      "category": "common",
-      "gloss": "no no"
     },
     {
       "khmer": "ឬទេ",
@@ -345,38 +555,21 @@
       "gloss": "or not"
     },
     {
-      "khmer": "អត់ទេ",
-      "roman": [
-        "ot te",
-        "ort te",
-        "ort teh",
-        "ot teh",
-        "ote",
-        "aotte"
-      ],
-      "category": "common",
-      "gloss": "no / not at all"
-    },
-    {
-      "khmer": "អត់មាន",
-      "roman": [
-        "ot mean",
-        "ort mean",
-        "otmean",
-        "otmeaan",
-        "aotmean",
-        "othmean"
-      ],
-      "category": "common",
-      "gloss": "don't have"
-    },
-    {
       "khmer": "មាន",
       "roman": [
         "mean"
       ],
       "category": "common",
       "gloss": "have"
+    },
+    {
+      "khmer": "គ្មាន",
+      "roman": [
+        "k'mean",
+        "kmean"
+      ],
+      "category": "common",
+      "gloss": "dont have"
     },
     {
       "khmer": "អត់ដឹងទេ",
@@ -453,12 +646,31 @@
       "gloss": "agree"
     },
     {
+      "khmer": "ព្រម",
+      "roman": [
+        "prom",
+        "prom",
+        "prorm"
+      ],
+      "category": "common",
+      "gloss": "agree"
+    },
+    {
       "khmer": "យល់ស្រប",
       "roman": [
         "yol srorp"
       ],
       "category": "common",
       "gloss": "agree / consent"
+    },
+    {
+      "khmer": "ស្រប",
+      "roman": [
+        "srorp",
+        "srorb"
+      ],
+      "category": "common",
+      "gloss": "agree"
     },
     {
       "khmer": "ត្រូវហើយ",
@@ -489,12 +701,28 @@
       "gloss": "wrong"
     },
     {
+      "khmer": "ខុស",
+      "roman": [
+        "khos"
+      ],
+      "category": "common",
+      "gloss": "wrong"
+    },
+    {
       "khmer": "មិនអីទេ",
       "roman": [
         "min ey te"
       ],
       "category": "common",
       "gloss": "no worries"
+    },
+    {
+      "khmer": "មិន",
+      "roman": [
+        "min"
+      ],
+      "category": "common",
+      "gloss": "no"
     },
     {
       "khmer": "ល្អ",
@@ -524,6 +752,14 @@
       "khmer": "ណាស់",
       "roman": [
         "nas"
+      ],
+      "category": "common",
+      "gloss": "very"
+    },
+    {
+      "khmer": "ម៉េស",
+      "roman": [
+        "mes"
       ],
       "category": "common",
       "gloss": "very"
@@ -579,6 +815,14 @@
       "gloss": "really / truly"
     },
     {
+      "khmer": "ពិត",
+      "roman": [
+        "pit"
+      ],
+      "category": "common",
+      "gloss": "really / truly"
+    },
+    {
       "khmer": "ពិតជា",
       "roman": [
         "pit chea",
@@ -594,6 +838,15 @@
       ],
       "category": "common",
       "gloss": "indeed / really"
+    },
+    {
+      "khmer": "ជា",
+      "roman": [
+        "jea",
+        "chea"
+      ],
+      "category": "common",
+      "gloss": "is"
     },
     {
       "khmer": "ប្រហែលជា",
@@ -613,12 +866,23 @@
         "prohel",
         "phel",
         "p'hel",
-        "praohel",
+        "phel",
         "phrohael",
         "prohaael"
       ],
       "category": "common",
       "gloss": "maybe / about"
+    },
+    {
+      "khmer": "អំពី",
+      "roman": [
+        "om pi",
+        "am pi",
+        "ompi",
+        "ampi"
+      ],
+      "category": "common",
+      "gloss": "about"
     },
     {
       "khmer": "ប្តូរចិត្ត",
@@ -629,6 +893,16 @@
       ],
       "category": "common",
       "gloss": "change one's mind"
+    },
+    {
+      "khmer": "ប្តូរ",
+      "roman": [
+        "p'do",
+        "pdo",
+        "do"
+      ],
+      "category": "common",
+      "gloss": "change"
     },
     {
       "khmer": "អា",
@@ -712,8 +986,7 @@
     {
       "khmer": "មី",
       "roman": [
-        "mi",
-        "mii"
+        "mi"
       ],
       "category": "pronouns",
       "gloss": "girl"
@@ -814,6 +1087,14 @@
       "gloss": "they"
     },
     {
+      "khmer": "គេ",
+      "roman": [
+        "ke"
+      ],
+      "category": "pronouns",
+      "gloss": "they"
+    },
+    {
       "khmer": "ពួក",
       "roman": [
         "pouk",
@@ -822,6 +1103,33 @@
       ],
       "category": "pronouns",
       "gloss": "they"
+    },
+    {
+      "khmer": "គ្នា",
+      "roman": [
+        "knea",
+        "k'nea"
+      ],
+      "category": "pronouns",
+      "gloss": "team"
+    },
+    {
+      "khmer": "ក្រុម",
+      "roman": [
+        "krom",
+        "khrom"
+      ],
+      "category": "pronouns",
+      "gloss": "team"
+    },
+    {
+      "khmer": "ក្រុមហ៊ុន",
+      "roman": [
+        "krom hun",
+        "khrom hun"
+      ],
+      "category": "pronouns",
+      "gloss": "company"
     },
     {
       "khmer": "លោក",
@@ -851,10 +1159,27 @@
       "gloss": "Mrs. / madam"
     },
     {
+      "khmer": "ស្រី",
+      "roman": [
+        "srey",
+        "s'rey"
+      ],
+      "category": "pronouns",
+      "gloss": "girl"
+    },
+    {
       "khmer": "អ្នកនាង",
       "roman": [
         "neak neang",
         "nak neang"
+      ],
+      "category": "pronouns",
+      "gloss": "Miss / lady"
+    },
+    {
+      "khmer": "នាង",
+      "roman": [
+        "neang"
       ],
       "category": "pronouns",
       "gloss": "Miss / lady"
@@ -865,8 +1190,8 @@
         "ktery",
         "k'tery"
       ],
-      "category": "verb",
-      "gloss": "iron"
+      "category": "pronoun",
+      "gloss": "gay"
     },
     {
       "khmer": "ខ្លួន",
@@ -930,12 +1255,18 @@
       "gloss": "all / everyone"
     },
     {
+      "khmer": "ទាំង",
+      "roman": [
+        "teang",
+        "tang"
+      ],
+      "category": "pronouns",
+      "gloss": "all"
+    },
+    {
       "khmer": "ម៉ែ",
       "roman": [
-        "mai",
         "mae",
-        "mer",
-        "may",
         "maee",
         "maai"
       ],
@@ -1022,6 +1353,16 @@
       "gloss": "older brother"
     },
     {
+      "khmer": "ប្រុស",
+      "roman": [
+        "bros",
+        "pros",
+        "phros"
+      ],
+      "category": "family",
+      "gloss": "boys"
+    },
+    {
       "khmer": "បងស្រី",
       "roman": [
         "bong srey",
@@ -1057,6 +1398,16 @@
       ],
       "category": "family",
       "gloss": "younger sister"
+    },
+    {
+      "khmer": "ប្អូន",
+      "roman": [
+        "p'oun",
+        "poun",
+        "p'o"
+      ],
+      "category": "family",
+      "gloss": "younger"
     },
     {
       "khmer": "យាយ",
@@ -1491,10 +1842,45 @@
       "gloss": "yesterday"
     },
     {
+      "khmer": "ភ្លាម",
+      "roman": [
+        "pleam",
+        "p'leam"
+      ],
+      "category": "time",
+      "gloss": "sudden"
+    },
+    {
+      "khmer": "រាល់",
+      "roman": [
+        "roul"
+      ],
+      "category": "time",
+      "gloss": "every"
+    },
+    {
+      "khmer": "ដង",
+      "roman": [
+        "dong",
+        "dorng"
+      ],
+      "category": "time",
+      "gloss": "time"
+    },
+    {
       "khmer": "ថ្ងៃស្អែក",
       "roman": [
         "thngai saek",
         "thngai saik"
+      ],
+      "category": "time",
+      "gloss": "tomorrow"
+    },
+    {
+      "khmer": "ស្អែក",
+      "roman": [
+        "saek",
+        "s'ek"
       ],
       "category": "time",
       "gloss": "tomorrow"
@@ -1637,8 +2023,7 @@
         "khhae",
         "kae",
         "khhe",
-        "qhae",
-        "ke"
+        "qhae"
       ],
       "category": "time",
       "gloss": "month"
@@ -1694,10 +2079,29 @@
       "gloss": "before / earlier"
     },
     {
+      "khmer": "មុន",
+      "roman": [
+        "mun",
+        "mon"
+      ],
+      "category": "time",
+      "gloss": "before"
+    },
+    {
+      "khmer": "សិន",
+      "roman": [
+        "sen",
+        "sern",
+        "sin"
+      ],
+      "category": "time",
+      "gloss": "wait"
+    },
+    {
       "khmer": "បន្ទាប់ពី",
       "roman": [
         "bantoab pi",
-        "p'torb"
+        "p'torb pi"
       ],
       "category": "time",
       "gloss": "after"
@@ -1959,12 +2363,22 @@
       "gloss": "rice / meal"
     },
     {
+      "khmer": "ប្រហិត",
+      "roman": [
+        "pror het",
+        "bror het",
+        "p'het"
+      ],
+      "category": "food",
+      "gloss": "meal"
+    },
+    {
       "khmer": "ម្ហូប",
       "roman": [
         "mhoub",
         "mhop",
-        "mhooob",
-        "mhooub",
+        "mhub",
+        "m'hub",
         "mhoph",
         "mhaop",
         "mhaoub",
@@ -1981,6 +2395,15 @@
       ],
       "category": "food",
       "gloss": "water"
+    },
+    {
+      "khmer": "ស្រា",
+      "roman": [
+        "sra",
+        "s'ra"
+      ],
+      "category": "food",
+      "gloss": "beer"
     },
     {
       "khmer": "ដោះគោ",
@@ -2032,14 +2455,6 @@
       "gloss": "fish"
     },
     {
-      "khmer": "សាច់ជ្រូក",
-      "roman": [
-        "jruk"
-      ],
-      "category": "food",
-      "gloss": "pork"
-    },
-    {
       "khmer": "សាច់",
       "roman": [
         "sach"
@@ -2070,8 +2485,9 @@
         "banlae",
         "bonlae",
         "p'lea",
-        "baonlae",
-        "baanlaae"
+        "b'lea",
+        "blea",
+        "p'lea"
       ],
       "category": "food",
       "gloss": "vegetable"
@@ -2221,6 +2637,25 @@
       "gloss": "eat"
     },
     {
+      "khmer": "សុី",
+      "roman": [
+        "c"
+      ],
+      "category": "food",
+      "gloss": "eat"
+    },
+    {
+      "khmer": "ច្រាស",
+      "roman": [
+        "jras",
+        "j'ras",
+        "chras",
+        "ch'ras"
+      ],
+      "category": "food",
+      "gloss": "eat"
+    },
+    {
       "khmer": "ផឹក",
       "roman": [
         "phoek",
@@ -2279,12 +2714,230 @@
       "gloss": "go"
     },
     {
+      "khmer": "ជូន",
+      "roman": [
+        "jun"
+      ],
+      "category": "verbs",
+      "gloss": "bring"
+    },
+    {
+      "khmer": "កុំភ្លៀង",
+      "roman": [
+        "kpleang",
+        "k'pleang"
+      ],
+      "category": "verbs",
+      "gloss": "slab"
+    },
+    {
+      "khmer": "រស់",
+      "roman": [
+        "rous",
+        "rus"
+      ],
+      "category": "verbs",
+      "gloss": "live"
+    },
+    {
+      "khmer": "បង្ខំ",
+      "roman": [
+        "p'khom",
+        "bong khom",
+        "bongkhom "
+      ],
+      "category": "verbs",
+      "gloss": "force"
+    },
+    {
+      "khmer": "ចៀន",
+      "roman": [
+        "jean"
+      ],
+      "category": "verbs",
+      "gloss": "fried"
+    },
+    {
+      "khmer": "បាញ់",
+      "roman": [
+        "banh",
+        "bnh"
+      ],
+      "category": "verbs",
+      "gloss": "shoot"
+    },
+    {
+      "khmer": "លិត",
+      "roman": [
+        "lit",
+        "let"
+      ],
+      "category": "verbs",
+      "gloss": "lick"
+    },
+    {
+      "khmer": "បាវ",
+      "roman": [
+        "bav"
+      ],
+      "category": "verbs",
+      "gloss": "suck"
+    },
+    {
+      "khmer": "ខ្វល់",
+      "roman": [
+        "kvol",
+        "k'vol",
+        "kvl",
+        "k'vl"
+      ],
+      "category": "verbs",
+      "gloss": "care"
+    },
+    {
+      "khmer": "ខ្ចិល",
+      "roman": [
+        "kjel",
+        "kjil",
+        "k'jel",
+        "k'jil"
+      ],
+      "category": "verbs",
+      "gloss": "bring"
+    },
+    {
+      "khmer": "ទ្រាំ",
+      "roman": [
+        "troum"
+      ],
+      "category": "verbs",
+      "gloss": "bear in"
+    },
+    {
+      "khmer": "ដាក់",
+      "roman": [
+        "dak"
+      ],
+      "category": "verbs",
+      "gloss": "put in"
+    },
+    {
+      "khmer": "ដក",
+      "roman": [
+        "dork"
+      ],
+      "category": "verbs",
+      "gloss": "pull out"
+    },
+    {
+      "khmer": "ហិត",
+      "roman": [
+        "het",
+        "hert"
+      ],
+      "category": "verbs",
+      "gloss": "smell"
+    },
+    {
+      "khmer": "ទុក",
+      "roman": [
+        "tuk"
+      ],
+      "category": "verbs",
+      "gloss": "keep"
+    },
+    {
+      "khmer": "បៀម",
+      "roman": [
+        "beam"
+      ],
+      "category": "verbs",
+      "gloss": "suck"
+    },
+    {
+      "khmer": "ចាយ",
+      "roman": [
+        "jay"
+      ],
+      "category": "verbs",
+      "gloss": "spend"
+    },
+    {
+      "khmer": "តាម",
+      "roman": [
+        "tam"
+      ],
+      "category": "verbs",
+      "gloss": "follow"
+    },
+    {
+      "khmer": "វាយ",
+      "roman": [
+        "vai"
+      ],
+      "category": "verbs",
+      "gloss": "fight"
+    },
+    {
+      "khmer": "យក",
+      "roman": [
+        "york",
+        "yk",
+        "yok",
+        "yor"
+      ],
+      "category": "verbs",
+      "gloss": "bring"
+    },
+    {
+      "khmer": "ហៅ",
+      "roman": [
+        "hav"
+      ],
+      "category": "verbs",
+      "gloss": "call"
+    },
+    {
+      "khmer": "អោយ",
+      "roman": [
+        "oy"
+      ],
+      "category": "verbs",
+      "gloss": "give"
+    },
+    {
+      "khmer": "ចេញ",
+      "roman": [
+        "jenh",
+        "jnh"
+      ],
+      "category": "verbs",
+      "gloss": "go away"
+    },
+    {
       "khmer": "ថា",
       "roman": [
         "tha"
       ],
       "category": "verbs",
       "gloss": "tell"
+    },
+    {
+      "khmer": "ប្រាប់",
+      "roman": [
+        "brab",
+        "brb"
+      ],
+      "category": "verbs",
+      "gloss": "tell"
+    },
+    {
+      "khmer": "កុំ",
+      "roman": [
+        "kom"
+      ],
+      "category": "verbs",
+      "gloss": "dont"
     },
     {
       "khmer": "នៅ",
@@ -3003,10 +3656,10 @@
         "khlei",
         "kley",
         "klei",
-        "khhlei",
-        "khhley",
-        "qhlei",
-        "khleee"
+        "k'ley",
+        "k'lei",
+        "kh'ley",
+        "kh'lei"
       ],
       "category": "adjectives",
       "gloss": "short"
@@ -3036,7 +3689,6 @@
         "taok",
         "thokh",
         "thaaok",
-        "tok",
         "thhaok"
       ],
       "category": "adjectives",
@@ -3182,7 +3834,7 @@
         "chhit",
         "cheet",
         "chith",
-        "jet",
+        "jit",
         "chyt"
       ],
       "category": "adjectives",
@@ -3354,11 +4006,18 @@
     {
       "khmer": "និង",
       "roman": [
-        "ng",
-        "nerg"
+        "ng"
       ],
       "category": "adjectives",
-      "gloss": "inside"
+      "gloss": "and"
+    },
+    {
+      "khmer": "នឹង",
+      "roman": [
+        "nerng"
+      ],
+      "category": "adjectives",
+      "gloss": "this"
     },
     {
       "khmer": "សប្បាយចិត្ត",
@@ -3376,6 +4035,39 @@
       ],
       "category": "feelings",
       "gloss": "happy"
+    },
+    {
+      "khmer": "ច្រណែន",
+      "roman": [
+        "jnen",
+        "j'nen",
+        "jnean",
+        "j'nean"
+      ],
+      "category": "feelings",
+      "gloss": "jealous"
+    },
+    {
+      "khmer": "ឈឺ",
+      "roman": [
+        "chue",
+        "cher",
+        "jnean",
+        "j'nean"
+      ],
+      "category": "feelings",
+      "gloss": "jealous"
+    },
+    {
+      "khmer": "ប្រច័ណ្ឌ",
+      "roman": [
+        "pjan",
+        "p'jan",
+        "p'chan",
+        "pchan"
+      ],
+      "category": "feelings",
+      "gloss": "jealous"
     },
     {
       "khmer": "ក្រៀមក្រំ",
@@ -3444,7 +4136,7 @@
         "tonh",
         "thhuny",
         "thhonh",
-        "thunh"
+        "thnh"
       ],
       "category": "feelings",
       "gloss": "bored"
@@ -3488,20 +4180,11 @@
       "roman": [
         "sror nos",
         "sro nos",
-        "sranaoh"
+        "sranaoh",
+        "s'nos"
       ],
       "category": "feelings",
       "gloss": "miss (someone)"
-    },
-    {
-      "khmer": "ចង់គេង",
-      "roman": [
-        "jong keng",
-        "jg kg",
-        "jong keng"
-      ],
-      "category": "feelings",
-      "gloss": "sleepy"
     },
     {
       "khmer": "អ្វី",
@@ -3516,6 +4199,14 @@
         "aveee",
         "eee",
         "awei"
+      ],
+      "category": "questions",
+      "gloss": "what"
+    },
+    {
+      "khmer": "ស្អី",
+      "roman": [
+        "s'ey"
       ],
       "category": "questions",
       "gloss": "what"
@@ -3653,6 +4344,14 @@
       "gloss": "yeah (casual)"
     },
     {
+      "khmer": "ម៉ែនតែន",
+      "roman": [
+        "men ten"
+      ],
+      "category": "slang",
+      "gloss": "really?"
+    },
+    {
       "khmer": "អញ",
       "roman": [
         "anh",
@@ -3748,6 +4447,16 @@
       "gloss": "not yet"
     },
     {
+      "khmer": "ទាន់",
+      "roman": [
+        "toun",
+        "toan",
+        "tourn"
+      ],
+      "category": "slang",
+      "gloss": "not yet"
+    },
+    {
       "khmer": "ទាន់ហើយ",
       "roman": [
         "toun hz",
@@ -3785,6 +4494,15 @@
       ],
       "category": "love",
       "gloss": "love (noun)"
+    },
+    {
+      "khmer": "សេចក្តី",
+      "roman": [
+        "sek kdey",
+        "sek kdei"
+      ],
+      "category": "love",
+      "gloss": "love"
     },
     {
       "khmer": "ចង់រៀបការ",
@@ -3828,6 +4546,14 @@
       "gloss": "lover / couple"
     },
     {
+      "khmer": "គូ",
+      "roman": [
+        "ku"
+      ],
+      "category": "love",
+      "gloss": "pair"
+    },
+    {    
       "khmer": "ក្រុមគ្រួសារថ្មី",
       "roman": [
         "krom kruosar thmey"
@@ -4137,6 +4863,15 @@
       "gloss": "school"
     },
     {
+      "khmer": "កន្លែង",
+      "roman": [
+        "kleng",
+        "k'leng"
+      ],
+      "category": "places",
+      "gloss": "school"
+    },
+    {
       "khmer": "សាកលវិទ្យាល័យ",
       "roman": [
         "sakolvityaly",
@@ -4279,10 +5014,15 @@
     {
       "khmer": "បន្ទប់ទឹក",
       "roman": [
-        "bantub teuk"
+        "bantub",
+        "p'tub",
+        "bontub",
+        "ban tub",
+        "bon tub",
+        "p'tob"
       ],
       "category": "places",
-      "gloss": "bathroom / toilet"
+      "gloss": "room"
     },
     {
       "khmer": "សាលា",
@@ -4292,6 +5032,15 @@
       ],
       "category": "school",
       "gloss": "school"
+    },
+    {
+      "khmer": "រឿង",
+      "roman": [
+        "rg",
+        "rerng"
+      ],
+      "category": "school",
+      "gloss": "story"
     },
     {
       "khmer": "គ្រូ",
@@ -4571,24 +5320,14 @@
       "khmer": "អញ្ចឹង",
       "roman": [
         "anh cheung",
-        "jerng",
         "jeng",
-        "anhchhoeng",
+        "jrng",
         "anhjoeng",
         "aanhchoeng",
         "anhchaoeng"
       ],
       "category": "expressions",
       "gloss": "so / like that"
-    },
-    {
-      "khmer": "អញ្ចឹងហើយ",
-      "roman": [
-        "jerng hz",
-        "jg hz"
-      ],
-      "category": "expressions",
-      "gloss": "that's right / exactly"
     },
     {
       "khmer": "ជាការពិត",
@@ -4621,19 +5360,6 @@
       ],
       "category": "abbrev",
       "gloss": "I (chat shorthand)"
-    },
-    {
-      "khmer": "សូមអភ័យទោស",
-      "roman": [
-        "s.a.t",
-        "sat",
-        "sath",
-        "s.a.th",
-        "saat",
-        "s.aa.t"
-      ],
-      "category": "abbrev",
-      "gloss": "please forgive me (formal apology)"
     },
     {
       "khmer": "សូមអរគុណ",
@@ -4924,6 +5650,15 @@
       "gloss": "stomach"
     },
     {
+      "khmer": "ដោះ",
+      "roman": [
+        "dos",
+        "dors"
+      ],
+      "category": "body",
+      "gloss": "boobs"
+    },
+    {
       "khmer": "ចង្កេះ",
       "roman": [
         "j'kes",
@@ -4968,12 +5703,10 @@
       "gloss": "teeth"
     },
     {
-      "khmer": "ក",
+      "khmer": "ក៏",
       "roman": [
         "kor",
-        "kaor",
-        "kr",
-        "khor"
+        "kr"
       ],
       "category": "body",
       "gloss": "neck"
@@ -4982,6 +5715,15 @@
       "khmer": "ដួង​ចិត្ត",
       "roman": [
         "duong chet"
+      ],
+      "category": "body",
+      "gloss": "heart (feelings)"
+    },
+    {
+      "khmer": "ចិត្ត",
+      "roman": [
+        "chet",
+        "jet"
       ],
       "category": "body",
       "gloss": "heart (feelings)"
@@ -5170,7 +5912,7 @@
         "chhma",
         "jhma",
         "chhmaa",
-        "chhhma",
+        "ch'ma",
         "chma"
       ],
       "category": "animals",
@@ -5182,7 +5924,7 @@
         "chhkae",
         "chhhkae",
         "chkae",
-        "chhkaae",
+        "ch'kea",
         "chhkhae",
         "chhqae",
         "jhkae"
@@ -5208,7 +5950,7 @@
         "chruk",
         "chhrouk",
         "chroukh",
-        "chrouq",
+        "jruk",
         "jrouk",
         "chroouk",
         "chroook",
@@ -5233,7 +5975,7 @@
       "roman": [
         "trei",
         "treee",
-        "threi",
+        "t'rey",
         "trey"
       ],
       "category": "animals",
@@ -5263,34 +6005,70 @@
     {
       "khmer": "សេះ",
       "roman": [
-        "seh"
+        "ses"
       ],
       "category": "animals",
       "gloss": "horse"
     },
     {
-      "khmer": "សត្វស្វា",
+      "khmer": "ស្វា",
       "roman": [
-        "sat sva"
+        "sva",
+        "s'va"
       ],
       "category": "animals",
       "gloss": "monkey"
     },
     {
-      "khmer": "ចាប់ផ្តើម",
+      "khmer": "សត្វ",
       "roman": [
-        "chab phdaem",
-        "jab pderm",
-        "jab p'derm",
-        "chaapptaaem",
-        "chaphphtaem",
-        "chhapptaem",
-        "chappthaem",
-        "chaptaem",
-        "japptaem"
+        "sat"
+      ],
+      "category": "animals",
+      "gloss": "animals"
+    },
+    {
+      "khmer": "ផ្តើម",
+      "roman": [
+        "phdaem",
+        "pderm",
+        "p'derm"
       ],
       "category": "verbs",
       "gloss": "start"
+    },
+    {
+      "khmer": "ចាប់",
+      "roman": [
+        "jab"
+      ],
+      "category": "verbs",
+      "gloss": "catch"
+    },
+    {
+      "khmer": "ណាត់",
+      "roman": [
+        "nat",
+        "nart"
+      ],
+      "category": "verb",
+      "gloss": "invite"
+    },
+    {
+      "khmer": "រៀប",
+      "roman": [
+        "reab"
+      ],
+      "category": "verbs",
+      "gloss": "prepare"
+    },
+    {
+      "khmer": "លួច",
+      "roman": [
+        "louch"
+      ],
+      "category": "verbs",
+      "gloss": "steal"
     },
     {
       "khmer": "បញ្ចប់",
@@ -5337,7 +6115,8 @@
     {
       "khmer": "លះបង់",
       "roman": [
-        "leas bong"
+        "leas bong",
+        "les bong"
       ],
       "category": "verbs",
       "gloss": "give up / sacrifice"
@@ -5346,7 +6125,9 @@
       "khmer": "សម្រេចចិត្ត",
       "roman": [
         "samrach chet",
-        "somrach jit"
+        "somrach jit",
+        "s'rach jit",
+        "s'rach jet"
       ],
       "category": "verbs",
       "gloss": "decide"
@@ -5354,7 +6135,9 @@
     {
       "khmer": "សម្រេច",
       "roman": [
-        "samrach"
+        "samrach",
+        "somrach",
+        "s'rach"
       ],
       "category": "verbs",
       "gloss": "decide"
@@ -5391,7 +6174,7 @@
       "khmer": "ឆ្លើយ",
       "roman": [
         "chlery",
-        "chhloeooy",
+        "ch'lery",
         "jhloeuy",
         "chhlaoeuy",
         "chhhloeuy",
@@ -5413,7 +6196,6 @@
         "ceu",
         "cheoo",
         "jher",
-        "cher",
         "cheou"
       ],
       "category": "verbs",
@@ -5495,8 +6277,7 @@
     {
       "khmer": "ណែនាំ",
       "roman": [
-        "nea norm",
-        "nae nrom"
+        "nea norm"
       ],
       "category": "verbs",
       "gloss": "introduce / recommend"
@@ -5512,10 +6293,12 @@
     {
       "khmer": "អនុញ្ញាត",
       "roman": [
-        "anonhnhat",
-        "aanonhnhaat",
-        "anonhnhath",
-        "anaonhnhat"
+        "ah nuk nhat",
+        "ahnuknhat",
+        "aknuknhat",
+        "ak nuk nhat",
+        "ah nu nhat",
+        "aknunhat"
       ],
       "category": "verbs",
       "gloss": "allow / permit"
@@ -5531,6 +6314,22 @@
       "gloss": "forbid"
     },
     {
+      "khmer": "ហាម",
+      "roman": [
+        "ham"
+      ],
+      "category": "verbs",
+      "gloss": "warn"
+    },
+    {
+      "khmer": "ឃាត់",
+      "roman": [
+        "khort"
+      ],
+      "category": "verbs",
+      "gloss": "warn"
+    },
+    {
       "khmer": "ថែទាំ",
       "roman": [
         "thae torm"
@@ -5539,10 +6338,18 @@
       "gloss": "take care of"
     },
     {
-      "khmer": "ថែរក្សា",
+      "khmer": "ថែ",
       "roman": [
-        "thae reaksa",
-        "thea raksa"
+        "thae"
+      ],
+      "category": "verbs",
+      "gloss": "take care of"
+    },
+    {
+      "khmer": "រក្សា",
+      "roman": [
+        "reaksa",
+        "raksa"
       ],
       "category": "verbs",
       "gloss": "preserve / maintain"
@@ -5552,23 +6359,19 @@
       "roman": [
         "samat",
         "samath",
-        "saamaat"
+        "saamaat",
+        "som art",
+        "som at"
       ],
       "category": "verbs",
       "gloss": "clean"
     },
     {
-      "khmer": "បោក",
-      "roman": [
-        "baok pdeak"
-      ],
-      "category": "verbs",
-      "gloss": "wash / deceive"
-    },
-    {
       "khmer": "ជួសជុល",
       "roman": [
-        "chuos chol"
+        "chuos chol",
+        "jous jul",
+        "jus jul"
       ],
       "category": "verbs",
       "gloss": "repair"
@@ -5576,7 +6379,7 @@
     {
       "khmer": "កសាង",
       "roman": [
-        "kasang",
+        "kor sang",
         "qasang",
         "kaasaang",
         "khasang"
@@ -5587,8 +6390,8 @@
     {
       "khmer": "បំផ្លាញ",
       "roman": [
-        "bomphlanh",
-        "baomphlanh",
+        "p'lanh",
+        "bom planh",
         "bomplanh",
         "bomphhlanh",
         "bomphlaanh"
@@ -5597,12 +6400,13 @@
       "gloss": "destroy"
     },
     {
-      "khmer": "ចាក់សោ",
+      "khmer": "ចាក់",
       "roman": [
-        "chak so"
+        "jak",
+        "chak"
       ],
       "category": "verbs",
-      "gloss": "lock"
+      "gloss": "stab"
     },
     {
       "khmer": "រកឃើញ",
@@ -5613,9 +6417,11 @@
       "gloss": "find"
     },
     {
-      "khmer": "ស្វែងរក",
+      "khmer": "ស្វែង",
       "roman": [
-        "svaeng rok"
+        "svaeng",
+        "sveng",
+        "s'veng"
       ],
       "category": "verbs",
       "gloss": "search for"
@@ -5623,7 +6429,18 @@
     {
       "khmer": "ជ្រើសរើស",
       "roman": [
-        "chreus reus"
+        "chreus reus",
+        "jrers rers",
+        "j'rers rers"
+      ],
+      "category": "verbs",
+      "gloss": "choose"
+    },
+    {
+      "khmer": "រើស",
+      "roman": [
+        "reus",
+        "rers"
       ],
       "category": "verbs",
       "gloss": "choose"
@@ -5637,12 +6454,33 @@
       "gloss": "share"
     },
     {
+      "khmer": "រំលែក",
+      "roman": [
+        "romlaek",
+        "m'lek",
+        "romlek",
+        "rom lek"
+      ],
+      "category": "verbs",
+      "gloss": "share"
+    },
+    {
+      "khmer": "ចែក",
+      "roman": [
+        "chaek",
+        "jek",
+        "chek"
+      ],
+      "category": "verbs",
+      "gloss": "share"
+    },
+    {
       "khmer": "ផ្ញើ",
       "roman": [
         "phnhoeu",
         "phnhaoeu",
-        "phnhoeou",
-        "pnhoeu",
+        "pnher",
+        "p'nher",
         "phhnhoeu",
         "phnhoeoo"
       ],
@@ -5652,9 +6490,9 @@
     {
       "khmer": "ទទួល",
       "roman": [
-        "totuol",
-        "totoool",
-        "totouol",
+        "ttoul",
+        "t'toul",
+        "tor toul",
         "taotuaol",
         "thothuol"
       ],
@@ -5664,10 +6502,12 @@
     {
       "khmer": "ត្រឡប់",
       "roman": [
-        "tralob",
-        "thralob",
-        "traalob",
-        "tralaob"
+        "t'lop",
+        "tror lop",
+        "thror lop",
+        "t'lob",
+        "thror lob",
+        "tror lob"
       ],
       "category": "verbs",
       "gloss": "return"
@@ -5677,7 +6517,8 @@
       "roman": [
         "sanya",
         "sania",
-        "saanyaa"
+        "saanyaa",
+        "sonya"
       ],
       "category": "verbs",
       "gloss": "promise"
@@ -5840,6 +6681,15 @@
       "khmer": "ប៉ិនប្រសប់",
       "roman": [
         "pen prosorb"
+      ],
+      "category": "adjectives",
+      "gloss": "skillful"
+    },
+    {
+      "khmer": "ប៉ិន",
+      "roman": [
+        "pen",
+        "pin"
       ],
       "category": "adjectives",
       "gloss": "skillful"
@@ -6154,15 +7004,6 @@
       "gloss": "professor"
     },
     {
-      "khmer": "ចា៎បង",
-      "roman": [
-        "cha bong",
-        "jah bong"
-      ],
-      "category": "slang",
-      "gloss": "yes, older sibling (casual)"
-    },
-    {
       "khmer": "អត់ចេះ",
       "roman": [
         "ot che",
@@ -6225,6 +7066,14 @@
       "gloss": "same / same here"
     },
     {
+      "khmer": "ដូច",
+      "roman": [
+        "doch"
+      ],
+      "category": "slang",
+      "gloss": "same"
+    },
+    {
       "khmer": "ខុសគ្នា",
       "roman": [
         "khos knea"
@@ -6271,6 +7120,17 @@
       ],
       "category": "slang",
       "gloss": "not finished yet"
+    },
+    {
+      "khmer": "ប្រទេស",
+      "roman": [
+        "bror tes",
+        "pror tes",
+        "p'tes",
+        "b'tes"
+      ],
+      "category": "country",
+      "gloss": "country"
     },
     {
       "khmer": "កម្ពុជា",
@@ -6448,6 +7308,16 @@
       "gloss": "bastard (lit. dog)"
     },
     {
+      "khmer": "ដំណើប",
+      "roman": [
+        "tnerb",
+        "t'nerb"
+      ],
+      "category": "curse",
+      "gloss": "loser"
+    },
+  
+    {
       "khmer": "អាចុយម៉្រាយ",
       "roman": [
         "ah choy mray",
@@ -6480,11 +7350,10 @@
       "gloss": "monkey (insult)"
     },
     {
-      "khmer": "អាឡប់",
+      "khmer": "ឡប់",
       "roman": [
-        "ah lob",
-        "alob",
-        "ah lop"
+        "lop",
+        "lob"
       ],
       "category": "curse",
       "gloss": "idiot"
@@ -6595,6 +7464,14 @@
       "gloss": "pussy"
     },
     {
+      "khmer": "កន្ដួយម៉ែវា",
+      "roman": [
+        "kdmv"
+      ],
+      "category": "curse",
+      "gloss": "pussy"
+    },
+    {
       "khmer": "ក្ដ",
       "roman": [
         "kdor",
@@ -6602,6 +7479,25 @@
       ],
       "category": "curse",
       "gloss": "dick"
+    },
+    {
+      "khmer": "រុន",
+      "roman": [
+        "run"
+      ],
+      "category": "curse",
+      "gloss": "hole"
+    },
+    {
+      "khmer": "ក្ដិត",
+      "roman": [
+        "kdet",
+        "kdit",
+        "k'det",
+        "k'dit"
+      ],
+      "category": "curse",
+      "gloss": "butt"
     },
     {
       "khmer": "រយែស",
@@ -6635,6 +7531,32 @@
       "gloss": "ery"
     },
     {
+      "khmer": "ហ៎",
+      "roman": [
+        "hor",
+        "hr"
+      ],
+      "category": "expression",
+      "gloss": "please"
+    },
+    {
+      "khmer": "អំនួត",
+      "roman": [
+        "om nout"
+      ],
+      "category": "expression",
+      "gloss": "ego"
+    },
+    {
+      "khmer": "ណ៎",
+      "roman": [
+        "nor",
+        "nr"
+      ],
+      "category": "expression",
+      "gloss": "aww"
+    },
+    {
       "khmer": "ហឺយ",
       "roman": [
         "hery"
@@ -6646,7 +7568,8 @@
       "khmer": "ហា",
       "roman": [
         "hah",
-        "huh"
+        "huh",
+        "ha"
       ],
       "category": "expression",
       "gloss": "huh"
@@ -6670,11 +7593,37 @@
       "gloss": "table"
     },
     {
+      "khmer": "អីវ៉ាន់",
+      "roman": [
+        "eyvan",
+        "e'van"
+      ],
+      "category": "object",
+      "gloss": "items"
+    },
+    {
+      "khmer": "ហ៊ុន",
+      "roman": [
+        "hun"
+      ],
+      "category": "object",
+      "gloss": "shares"
+    },
+    {
+      "khmer": "សោ",
+      "roman": [
+        "sao"
+      ],
+      "category": "object",
+      "gloss": "key"
+    },
+    {
       "khmer": "កៅអី",
       "roman": [
         "kao ey",
         "kav ey",
-        "kav ey"
+        "kav ey",
+        "k'ey"
       ],
       "category": "object",
       "gloss": "chair"
@@ -6692,7 +7641,8 @@
       "khmer": "ខ្នើយ",
       "roman": [
         "khnuoy",
-        "knery"
+        "knery",
+        "k'nery"
       ],
       "category": "object",
       "gloss": "pillow"
@@ -6714,6 +7664,15 @@
       ],
       "category": "object",
       "gloss": "cabinet"
+    },
+    {
+      "khmer": "ទូទឹកកក",
+      "roman": [
+        "tu tirk kork",
+        "tu terk kork"
+      ],
+      "category": "object",
+      "gloss": "fridge"
     },
     {
       "khmer": "ទ្វារ",
@@ -6750,7 +7709,8 @@
       "khmer": "អំពូល",
       "roman": [
         "ampoul",
-        "ampul"
+        "ampul",
+        "m'pul"
       ],
       "category": "object",
       "gloss": "light bulb"
@@ -6787,7 +7747,8 @@
       "khmer": "កណ្ដុរ",
       "roman": [
         "kandor",
-        "mouse"
+        "mouse",
+        "k'dol"
       ],
       "category": "object",
       "gloss": "computer mouse"
@@ -7225,7 +8186,9 @@
         "kravil trocheak",
         "kravil trocheark",
         "kraviltrocheak",
-        "kravel trocheak"
+        "kravel trocheak",
+        "kror vel tjeak",
+        "kror vil tjeak"
       ],
       "category": "object",
       "gloss": "earrings"
@@ -7277,8 +8240,7 @@
       "khmer": "ខ្លែង",
       "roman": [
         "khleng",
-        "khlaeng",
-        "kleng"
+        "khlaeng"
       ],
       "category": "object",
       "gloss": "kite"
